@@ -31,27 +31,13 @@
 
 <br />
 
-<!-- ============ ABOUT: 65 / 35 SPLIT ============ -->
 <h2 align="center">About Me</h2>
-<p align="center"><i>Engineering useful products, learning how systems work, and solving challenging problems.</i></p>
 
-<table align="center" width="100%" cellspacing="0" cellpadding="16">
-  <tr>
-    <td width="65%" valign="middle">
-      <h3>Vivek Soni <sub> / Software Developer</sub></h3>
-      <p>I'm an undergraduate at <b>IIIT Bhagalpur</b> with a focus on full-stack development and AI-powered software. I enjoy turning product ideas into working applications and understanding the systems behind them.</p>
-      <p><b>Experience</b><br />Full Stack Developer Intern · Li-Mat Soft Solutions Pvt. Ltd.<br /><sub>February – May 2025</sub></p>
-      <p><b>What I build</b><br />Real-time collaborative developer tools, AI-powered applications and reliable web services.</p>
-      <p><b>Currently exploring</b><br />System design · Docker · Cloud infrastructure · Distributed systems</p>
-      <p><b>Outside development</b><br />Competitive programming and algorithmic problem-solving.</p>
-    </td>
-    <td width="35%" valign="middle" align="center">
-      <img src="https://raw.githubusercontent.com/VivekSoni2006/VivekSoni2006/main/assets/vivek-soni.jpg" width="165" alt="Portrait of Vivek Soni" />
-      <p><b>IIIT Bhagalpur</b><br /><sub>Electronics &amp; Communication</sub></p>
-      <a href="mailto:01vivek.soni@gmail.com"><img alt="Get in touch" src="https://img.shields.io/badge/GET_IN_TOUCH-2DD4BF?style=flat-square&amp;labelColor=1A2424&amp;color=2DD4BF" /></a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+Undergraduate at <b>IIIT Bhagalpur</b> and former Full Stack Developer Intern at <b>Li-Mat Soft Solutions</b>.<br />
+Focused on full-stack engineering, AI-powered applications and algorithmic problem-solving.<br />
+Currently exploring system design, distributed systems and cloud infrastructure.
+</p>
 
 <br />
 
@@ -85,21 +71,17 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=VivekSoni2006&amp;hide_border=true&amp;background=101418&amp;ring=2DD4BF&amp;fire=2DD4BF&amp;currStreakLabel=99F6E4&amp;sideLabels=99F6E4&amp;currStreakNum=E5E7EB&amp;sideNums=E5E7EB&amp;dates=99F6E4&amp;stroke=1A2424" />
     <img width="88%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=VivekSoni2006&amp;hide_border=true&amp;background=FFFFFF&amp;ring=0F766E&amp;fire=0D9488&amp;currStreakLabel=0F766E&amp;sideLabels=0F766E&amp;currStreakNum=101418&amp;sideNums=101418&amp;dates=475569&amp;stroke=E5E7EB" />
   </picture>
-  <p><a href="https://github.com/VivekSoni2006?tab=overview">View my contributions on GitHub</a></p>
 </div>
 
-<!-- CONTRIBUTION SNAKE
-Workflow: .github/workflows/snake.yml
-The animation will be enabled here after the output branch contains both SVGs.
-No broken SVG links are displayed until then.
+<h2 align="center">Contribution Snake</h2>
+<div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VivekSoni2006/VivekSoni2006/output/github-contribution-grid-snake-dark.svg" />
-  <img width="96%" alt="Animated contribution snake" src="https://raw.githubusercontent.com/VivekSoni2006/VivekSoni2006/output/github-contribution-grid-snake.svg" />
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VivekSoni2006/VivekSoni2006/output/github-contribution-grid-snake-dark.svg" />
+<img width="96%" alt="Contribution snake" src="https://raw.githubusercontent.com/VivekSoni2006/VivekSoni2006/output/github-contribution-grid-snake.svg" />
 </picture>
--->
+</div>
 
 <div align="center">
-  <p><i>Thanks for stopping by.</i></p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:101418,100:2DD4BF&amp;height=115&amp;section=footer" />
     <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1A2424,100:2DD4BF&amp;height=115&amp;section=footer" />
