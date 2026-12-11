@@ -1,4 +1,3 @@
-````markdown
 <div align="center">
 
 <!-- ============ BANNER (light/dark responsive) ============ -->
@@ -164,4 +163,3 @@
 </picture>
 
 </div>
-````
