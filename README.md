@@ -34,9 +34,15 @@
 <h2 align="center">About Me</h2>
 
 <p align="center">
-Undergraduate at <b>IIIT Bhagalpur</b> and former Full Stack Developer Intern at <b>Li-Mat Soft Solutions</b>.<br />
-Focused on full-stack engineering, AI-powered applications and algorithmic problem-solving.<br />
-Currently exploring system design, distributed systems and cloud infrastructure.
+I'm an undergraduate at <b>IIIT Bhagalpur</b> with a strong interest in software engineering, full-stack development and Generative AI. I enjoy building practical applications that combine intuitive interfaces with reliable backend systems.
+</p>
+
+<p align="center">
+Previously, I worked as a <b>Full Stack Developer Intern at Li-Mat Soft Solutions Pvt. Ltd.</b>, gaining hands-on experience in application development, backend implementation and deployment.
+</p>
+
+<p align="center">
+Beyond development, I actively practice competitive programming and explore system design, distributed systems, containerization and cloud infrastructure. My goal is to continuously strengthen my engineering fundamentals and build scalable, meaningful software.
 </p>
 
 <br />
