@@ -65,7 +65,6 @@ Beyond development, I actively practice competitive programming and explore syst
 <div align="center">
   <p><b>CodeChef:</b> 3-star · Peak rating 1606 · 350+ problems solved</p>
   <p><b>LeetCode:</b> Peak rating 1543 · 250+ problems solved</p>
-  <p><b>Certification:</b> Machine Learning Specialization — Coursera</p>
 </div>
 
 <br />
